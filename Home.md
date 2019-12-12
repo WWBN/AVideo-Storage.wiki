@@ -1,1 +1,1 @@
-Welcome to the YouPHPTube-Storage wiki!
+Welcome to the AVideo-Storage wiki!
