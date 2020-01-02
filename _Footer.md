@@ -1,1 +1,1 @@
-<a href="http://dev.wwbn.com/AVideo_Platform/">AVideo Platform Project</a> - <a href="https://avideo.com">AVideo®</a> - <a href="https://platform.avideo.com">Audio Video Platform</a>
+<a href="https://platform.avideo.com">Audio Video Platform</a>
