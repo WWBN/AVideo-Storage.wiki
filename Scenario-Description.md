@@ -29,7 +29,7 @@ You have 3 options to decide where to host your videos.
 
 The image below shows the screen where these options are set.
 
-![YPTStorage configuration screen](https://www.youphptube.com/img/prints/YPTStorage1.PNG)
+![AVideo Storage configuration screen](https://platform.avideo.com/website/assets/151/images/avideo_storage_ss.jpg)
 
 # Encoders
 
