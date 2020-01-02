@@ -33,4 +33,4 @@ The image below shows the screen where these options are set.
 
 # Encoders
 
-In the above case, I can install the encoder on any of the servers, or even all four servers, and to balance encoding I will need Encoder Network https://github.com/YouPHPTube/YouPHPTube-Encoder-Network
+In the above case, I can install the encoder on any of the servers, or even all four servers, and to balance encoding I will need Encoder Network https://github.com/WWBN/AVideo-Encoder-Network
