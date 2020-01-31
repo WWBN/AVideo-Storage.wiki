@@ -6,7 +6,7 @@ We assume that my Streamer is currently installed on a 100 GB Disk server locate
 
 We know this is not enough for our video site project so I will need at least 30 TB.
 
-The good part is that not necessarily this 30 TB need to be on the same server, they can be distributed on different servers.
+The good part is the 30 TB can be distributed on different servers.
 
 We also assume that I only find servers with 12 TB disks.
 
